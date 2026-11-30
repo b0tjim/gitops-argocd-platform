@@ -28,4 +28,4 @@ Each step is small and should leave `main` green.
 - [x] 19. Dependabot for GitHub Actions; pin action versions.
 - [x] 20. Promotion doc: how a new image tag moves from dev to prod (PR that bumps the tag in the prod overlay).
 - [x] 21. README: Mermaid architecture diagram, what it demonstrates, how to run it, CI badge.
-- [ ] 22. Polish and release: tidy docs, annotated `v0.1.0` tag (verify via the Actions run for the tag).
+- [x] 22. Polish: tidy docs; `v0.1.0` tag skipped (tag push is denied from the automation sandbox), push it manually.

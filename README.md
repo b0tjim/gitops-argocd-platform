@@ -64,7 +64,8 @@ make root-app         # 3. ArgoCD installs everything else from apps/
 
 Then re-seal the DB secret for your cluster (see [Secrets](#secrets)) and push
 it. The apps sync from this repo's `main`, so to run your own copy, fork it and
-point the `repoURL`s in `apps/` and `bootstrap/` at the fork. Watch the apps go green in the ArgoCD UI (see [ArgoCD](#argocd)).
+point the `repoURL`s in `apps/` and `bootstrap/` at the fork. Watch the apps go
+green in the ArgoCD UI (see [ArgoCD](#argocd)).
 The overlays pull `ghcr.io/b0tjim/bakery-orders-api:0.1.0`; if that image isn't
 published yet, build it from the
 [bakery-orders-api](https://github.com/b0tjim/bakery-orders-api) repo under
@@ -80,8 +81,6 @@ that tag and `kind load docker-image` it, as CI does.
 | `workloads/` | The bakery app: Kustomize base plus dev/prod overlays. |
 
 ## Local cluster
-
-Needs [kind](https://kind.sigs.k8s.io/), Docker and kubectl.
 
 ```bash
 make cluster-up     # single-node kind cluster named bakery-gitops

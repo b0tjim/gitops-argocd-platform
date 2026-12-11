@@ -143,6 +143,11 @@ SealedSecret can't be decrypted by that fresh controller (it was sealed with a
 throwaway cert), so the job creates a CI-only plain DB Secret first; the
 SealedSecret shows as Degraded there, which is expected.
 
+## How it was built
+
+[EXPLANATION.md](EXPLANATION.md) walks through every roadmap step and the
+reasoning behind it.
+
 ## License
 
 MIT
